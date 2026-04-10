@@ -70,7 +70,7 @@ export default function Dashboard() {
     if (!editingReel) return
     
     try {
-      await axios.put(`${API_URL}/api/reels/${editingReel.id}`, formData)
+      await axios.put(`${API_URL}api/reels/${editingReel.id}`, formData)
       await fetchData()
       closeModal()
     } catch (error) {
