@@ -45,8 +45,8 @@ export default function Dashboard() {
   const fetchData = async () => {
     try {
       const [reelsRes, statsRes] = await Promise.all([
-        axios.get(`${API_URL}/api/reels`),
-        axios.get(`${API_URL}/api/stats`)
+        axios.get(`${API_URL}api/reels`),
+        axios.get(`${API_URL}api/stats`)
       ])
       setReels(reelsRes.data.reels)
       setStats(statsRes.data)
